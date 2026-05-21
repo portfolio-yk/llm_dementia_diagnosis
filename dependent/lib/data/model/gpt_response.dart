@@ -1,0 +1,13 @@
+class GptResponse {
+  late String response;
+
+  GptResponse.fromJson(Map<String, dynamic> json){
+    response = json['response'];
+  }
+
+  Map<String, dynamic> toJson(){
+    final Map<String, dynamic> data = <String, dynamic>{};
+    data['response'] = response;
+    return data;
+  }
+}
